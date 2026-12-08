@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
 
       - name: Build and Deploy
-        uses: shalzz/zola-deploy-action@v0.22.0
+        uses: shalzz/zola-deploy-action@v0.23.1
         env:
           # Target branch for the built site
           PAGES_BRANCH: gh-pages
