@@ -1,10 +1,13 @@
 +++
 title = "Projects"
-template = "projects.html"
-# User requested projects.toml template, ensuring correct .html extension for Zola template
+sort_by = "weight"
+template = "cards.html"
+insert_anchor_links = "left"
+
+[extra]
+show_reading_time = false
+quick_navigation_buttons = true
 +++
 
-Here you can list your projects. Tabi often uses a data file for this, but if using markdown content:
-
-- Project 1
-- Project 2
+Selected open-source projects spanning desktop applications, web services, data
+catalogues, and polyglot API implementations.
